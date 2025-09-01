@@ -1,0 +1,10 @@
+Flask
+pymongo
+pandas
+xlsxwriter
+python-dotenv
+gunicorn
+sentence-transformers
+faiss-cpu
+PyPDF2
+python-docx
